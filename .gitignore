@@ -1,0 +1,22 @@
+# Build
+build/
+bin/
+out/
+
+# executables
+*.exe
+*.out
+
+# object files
+*.o
+*.obj
+
+# Visual Studio / VSCode
+.vscode/*
+!.vscode/settings.json
+
+# logs
+*.log
+
+# temp
+*.tmp
